@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://1988marinsainz-sketch.github.io/jose-antonio-candidature/la-cuarta-industria/sitemap.xml
